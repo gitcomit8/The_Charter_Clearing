@@ -1,0 +1,8 @@
+Name,DisplayName,PayResource,PayQty,ReceiveResource,ReceiveQty
+BuyWood,Buy 10 Wood,Coins,15,Wood,10
+BuyFood,Buy 10 Food,Coins,15,Food,10
+SellWood,Sell 10 Wood,Wood,10,Coins,5
+SellBerries,Sell 10 Berries,Berries,10,Coins,6
+SellMelons,Sell 10 Melons,Melons,10,Coins,6
+SellPumpkins,Sell 10 Pumpkins,Pumpkins,10,Coins,6
+SellRootVeg,Sell 10 Root Veg,RootVeg,10,Coins,6

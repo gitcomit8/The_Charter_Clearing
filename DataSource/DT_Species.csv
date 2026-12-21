@@ -1,0 +1,4 @@
+Name,DisplayName,BonusBuildingA,BonusBuildingB,BonusYieldBps,MoveSpeedMult,DailyAssignedMoodBonus
+Bear,Bear,LumberYard,Workshop,3000,0.85,0
+Fox,Fox,CropPlot,FestivalStall,2500,1.25,0
+Owl,Owl,Kitchen,Workshop,2500,1.00,1

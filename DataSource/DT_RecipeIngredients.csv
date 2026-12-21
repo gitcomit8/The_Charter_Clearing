@@ -1,0 +1,6 @@
+Name,RecipeID,ResourceOrAnyCrop,Quantity
+Ing_Cook_1,R_CookMeals,AnyCrop,2
+Ing_Craft_1,R_MakeCrafts,Wood,1
+Ing_Craft_2,R_MakeCrafts,AnyCrop,1
+Ing_SellCrop_1,R_SellCrops,AnyCrop,2
+Ing_SellCraft_1,R_SellCrafts,Crafts,1

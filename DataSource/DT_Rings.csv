@@ -1,0 +1,4 @@
+Name,RingIndex,UnlockTier,RadiusCm,SlotCount,AngleStepDeg,MinNavGapCm
+Ring1,1,1,760,8,45.0,181
+Ring2,2,2,1400,12,30.0,324
+Ring3,3,3,2050,16,22.5,399

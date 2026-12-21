@@ -1,0 +1,7 @@
+Name,DisplayName,UnlockTier,WoodCost,CoinCost,UpgradeWoodCost,UpgradeCoinCost,BuildDurationMs,UpgradeDurationMs,BaseSlotsLv1,BaseSlotsLv2,PopCapLv1,PopCapLv2,DefaultRecipeID,FootprintDiameterCm
+Burrow,Burrow,1,15,0,20,20,10000,12000,0,0,2,4,,400
+CropPlot,CropPlot,1,10,0,15,20,10000,12000,2,3,0,0,R_HarvestSeasonal,400
+LumberYard,LumberYard,1,12,0,20,25,10000,12000,2,3,0,0,R_ChopWood,400
+Kitchen,Kitchen,2,20,15,25,35,10000,12000,2,3,0,0,R_CookMeals,400
+Workshop,Workshop,3,25,25,30,45,10000,12000,2,3,0,0,R_MakeCrafts,400
+FestivalStall,FestivalStall,3,20,20,25,40,10000,12000,1,2,0,0,R_SellCrafts,400

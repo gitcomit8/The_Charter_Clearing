@@ -1,0 +1,10 @@
+Name,DisplayName,Category,StorageCap,StartingQty,ColorHex
+Wood,Wood,Material,999,40,#8B5A2B
+Berries,Berries,Crop,500,12,#C83E6B
+Melons,Melons,Crop,500,0,#59A96A
+Pumpkins,Pumpkins,Crop,500,0,#D97B29
+RootVeg,RootVeg,Crop,500,0,#A66E4E
+Food,Food,Provision,999,16,#E3A857
+Crafts,Crafts,Refined,999,0,#5E7CE2
+Coins,Coins,Currency,99999,25,#F2C94C
+Prestige,Prestige,Score,999999,0,#9B51E0

@@ -1,0 +1,5 @@
+Name,TierIndex,UnlocksRing,UpgradeDiscountBps,GlobalYieldBonusBps
+Tier1,1,1,0,0
+Tier2,2,2,0,0
+Tier3,3,3,0,0
+Tier4,4,3,2000,1000

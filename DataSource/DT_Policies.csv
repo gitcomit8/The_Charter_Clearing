@@ -1,0 +1,7 @@
+Name,DisplayName,Tier,PairGroup,StallCoinBps,GlobalYieldBps,CropYieldBps,ExtraProdSlots,GuildTaxPer4Pop,NormalShiftMoodBonus,FestivalRewardBps,FestivalCropRefundBps
+NightMarket,Night Market,1,1,3000,0,-1000,0,0,0,0,0
+EarlyRest,Early Rest,1,1,0,0,0,0,0,4,0,0
+ApprenticeShifts,Apprentice Shifts,2,2,0,-1500,0,1,0,0,0,0
+MasterGuild,Master Guild,2,2,0,2500,0,0,1,0,0,0
+GrandFeast,Grand Feast,3,3,0,0,0,0,0,0,5000,0
+SurplusReserve,Surplus Reserve,3,3,0,0,0,0,0,0,0,5000

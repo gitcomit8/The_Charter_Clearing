@@ -1,0 +1,5 @@
+Name,DisplayName,SeasonIndex,ActiveCrop,GroundTintHex,FestivalID,FlavorText
+Spring,Spring,0,Berries,#98C9A3,SpringFair,Soft thaw returns to the clearing. Berries sprout along the rings.
+Summer,Summer,1,Melons,#52B788,SummerMarket,Long sunlit days ripen sweet Melons. Keep the Kitchen stocked!
+Autumn,Autumn,2,Pumpkins,#D4A373,AutumnFeast,Amber leaves fall as Pumpkins mature. Crafts are in high demand.
+Winter,Winter,3,RootVeg,#DCEEF8,CharterRestoration,Frost settles over the hollow. Harvest Root Veg to restore the Charter Tree.

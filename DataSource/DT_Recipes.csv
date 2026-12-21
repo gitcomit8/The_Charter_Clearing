@@ -1,0 +1,7 @@
+Name,BuildingID,OutputResource,OutputQty,CycleMs,bUsesSeasonalOutput
+R_HarvestSeasonal,CropPlot,Berries,2,10000,true
+R_ChopWood,LumberYard,Wood,2,10000,false
+R_CookMeals,Kitchen,Food,3,10000,false
+R_MakeCrafts,Workshop,Crafts,2,10000,false
+R_SellCrops,FestivalStall,Coins,8,10000,false
+R_SellCrafts,FestivalStall,Coins,12,10000,false
