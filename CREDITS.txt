@@ -1,0 +1,15 @@
+The Charter Clearing — Credits (v2.0 MVP)
+============================================
+
+Design & Engineering:
+- The Charter Clearing Team
+
+Engine & Tools:
+- Unreal Engine 5.9.0 (Epic Games, Inc.)
+- Visual Studio 2026 / MSVC 14.50
+- Bundled Engine Typography: Roboto (Apache 2.0)
+
+Audio & Visual Placeholders:
+- All primitive 3D meshes and particles built from Unreal Engine BasicShapes.
+- All v2.0 MVP sound effects and ambient loops procedurally synthesized via tools/generate_audio_assets.py (original, royalty-free).
+- See docs/PLACEHOLDER_ASSETS.md for full swap manifest.

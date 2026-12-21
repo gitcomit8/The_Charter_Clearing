@@ -1,0 +1,7 @@
+The Charter Clearing (v2.0 MVP)
+Copyright (c) 2026 The Charter Clearing Authors.
+
+All project-original source code, documentation, data tables, and synthesized
+placeholder audio assets are provided for personal review and testing.
+Unreal Engine runtime components remain subject to the Unreal Engine EULA
+(https://www.unrealengine.com/eula).
